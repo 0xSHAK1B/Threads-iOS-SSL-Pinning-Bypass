@@ -6,12 +6,12 @@
 
 <br>
 
-[![Download IPA](https://img.shields.io/badge/⬇_Download_IPA_(v452.0.0.35.54)-000000?style=for-the-badge&logo=threads&logoColor=white)](../../releases/latest)
+[![Download IPA](https://img.shields.io/badge/⬇_Download_IPA_(v458.0.0.33.128)-000000?style=for-the-badge&logo=threads&logoColor=white)](../../releases/latest)
 [![Telegram](https://img.shields.io/badge/Chat_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MUH4MM4DSH4KIB)
 
 ![iOS](https://img.shields.io/badge/iOS_14.0+-000000?style=flat-square&logo=apple&logoColor=white)
 ![ARM64](https://img.shields.io/badge/arm64-blue?style=flat-square)
-![Version](https://img.shields.io/badge/Threads-v452.0.0.35.54-000000?style=flat-square&logo=threads&logoColor=white)
+![Version](https://img.shields.io/badge/Threads-v458.0.0.33.128-000000?style=flat-square&logo=threads&logoColor=white)
 ![Updated](https://img.shields.io/badge/Updated-Regularly-brightgreen?style=flat-square)
 
 </div>
@@ -30,9 +30,10 @@
 
 <div align="center">
 
-<img width="586" height="793" alt="Image" src="https://github.com/user-attachments/assets/f826b93d-943f-42a2-8c6a-d202cf9a9baa" />
+<img width="1276" height="862" alt="image" src="https://github.com/user-attachments/assets/aa93f562-f461-4485-8d4d-bc74815c330f" />
 
-> Live capture — Threads iOS HTTPS traffic intercepted in cleartext. **v452.0.0.35.54**.
+
+> Live capture — Threads iOS HTTPS traffic intercepted in cleartext. **v458.0.0.33.128**.
 
 </div>
 
@@ -42,7 +43,7 @@
 
 | App | Bundle ID | Version | Arch | Status |
 |-----|-----------|:-------:|:----:|:------:|
-| Threads for iOS | `com.burbn.barcelona` | **452.0.0.35.54** | `arm64` | ✅ [**Download**](../../releases/latest) |
+| Threads for iOS | `com.burbn.barcelona` | **458.0.0.33.128** | `arm64` | ✅ [**Download**](../../releases/latest) |
 
 > Grab the patched IPA from the [**Releases**](../../releases/latest) section. Need the newest build or another version? [Message me on Telegram](https://t.me/MUH4MM4DSH4KIB).
 
