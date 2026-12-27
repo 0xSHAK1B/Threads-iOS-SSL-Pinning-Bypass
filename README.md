@@ -30,7 +30,7 @@
 
 <div align="center">
 
-<img width="1276" height="862" alt="image" src="https://github.com/user-attachments/assets/aa93f562-f461-4485-8d4d-bc74815c330f" />
+<img width="1276" height="862" alt="Threads iOS SSL pinning bypass — HTTPS traffic intercepted in cleartext" src="https://github.com/user-attachments/assets/aa93f562-f461-4485-8d4d-bc74815c330f" />
 
 
 > Live capture — Threads iOS HTTPS traffic intercepted in cleartext. **v458.0.0.33.128**.
